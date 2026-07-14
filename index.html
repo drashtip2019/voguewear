@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="VogueWear is a premium fashion e-commerce landing page with luxury styling, elegant collections, and immersive animations."
+    />
+    <title>VogueWear | Luxury Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" aria-hidden="true">
+      <div class="loader-ring"></div>
+      <p>VogueWear</p>
+    </div>
+
+    <div class="scroll-progress"></div>
+    <div class="mouse-glow"></div>
+
+    <header class="navbar" id="top">
+      <a href="#home" class="brand">VogueWear</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#women">Women</a>
+        <a href="#men">Men</a>
+        <a href="#accessories">Accessories</a>
+        <a href="#sale">Sale</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24"><path d="M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 0 8.5 8.5"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-6.7-4.3-8.6-8.1C2 10.4 2.7 7.7 5 6.6c1.9-.9 4.2-.2 5.6 1.6 1.4-1.8 3.7-2.5 5.6-1.6 2.3 1.1 3 3.8 1.6 6.3C18.7 16.7 12 21 12 21Z"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24"><path d="M3 4h2l2 10h9l2-7H7"/><circle cx="10" cy="18" r="1.5"/><circle cx="17" cy="18" r="1.5"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Profile">
+          <svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4 0-7 2.2-7 5v1h14v-1c0-2.8-3-5-7-5Z"/></svg>
+        </button>
+        <a class="btn btn-gold" href="#sale">Shop Now</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Spring / Summer 2026</span>
+          <h1>Wear Your Confidence</h1>
+          <p>
+            Discover premium fashion for every season with timeless style and
+            exceptional quality crafted for modern luxury living.
+          </p>
+          <div class="hero-actions">
+            <a href="#new-arrivals" class="btn btn-dark">Shop Now</a>
+            <a href="#collection" class="btn btn-light">Explore Collection</a>
+          </div>
+          <div class="hero-badges">
+            <div class="badge-card">
+              <strong>Up to 60% OFF</strong>
+              <span>Limited-time luxury drops</span>
+            </div>
+            <div class="badge-card subtle">
+              <strong>New Atelier</strong>
+              <span>Exclusive capsule launch</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"
+              alt="Luxury fashion model in elegant outfit"
+            />
+          </div>
+          <div class="floating-orb orb-1"></div>
+          <div class="floating-orb orb-2"></div>
+          <div class="floating-card">Signature Edit</div>
+        </div>
+      </section>
+
+      <section class="marquee reveal" aria-label="Featured brands">
+        <div class="marquee-track">
+          <span>GUCCI</span><span>PRADA</span><span>SAINT LAURENT</span>
+          <span>CHANEL</span><span>DIOR</span><span>LOUIS VUITTON</span>
+          <span>GUCCI</span><span>PRADA</span><span>SAINT LAURENT</span>
+          <span>CHANEL</span><span>DIOR</span><span>LOUIS VUITTON</span>
+        </div>
+      </section>
+
+      <section class="categories section" id="women">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Curated Edit</p>
+          <h2>Explore by Category</h2>
+        </div>
+        <div class="category-grid">
+          <article class="category-card reveal">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=600&q=80" alt="Women collection" />
+            <div class="card-overlay">
+              <span>👗</span>
+              <h3>Women</h3>
+            </div>
+          </article>
+          <article class="category-card reveal">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Men collection" />
+            <div class="card-overlay">
+              <span>🧥</span>
+              <h3>Men</h3>
+            </div>
+          </article>
+          <article class="category-card reveal">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Kids collection" />
+            <div class="card-overlay">
+              <span>🧸</span>
+              <h3>Kids</h3>
+            </div>
+          </article>
+          <article class="category-card reveal">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Shoes collection" />
+            <div class="card-overlay">
+              <span>👟</span>
+              <h3>Shoes</h3>
+            </div>
+          </article>
+          <article class="category-card reveal">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80" alt="Bags collection" />
+            <div class="card-overlay">
+              <span>👜</span>
+              <h3>Bags</h3>
+            </div>
+          </article>
+          <article class="category-card reveal">
+            <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=600&q=80" alt="Accessories collection" />
+            <div class="card-overlay">
+              <span>💍</span>
+              <h3>Accessories</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="featured section" id="new-arrivals">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Picks</p>
+          <h2>New Arrivals</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=700&q=80" alt="Tailored blazer" />
+              <img class="hover-image" src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=700&q=80" alt="Blazer alternate view" />
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Velvet Atelier Blazer</h3>
+                <p>VogueWear</p>
+              </div>
+              <div class="rating">★★★★★</div>
+              <div class="price-row">
+                <span class="price old">$320</span>
+                <span class="price new">$240</span>
+              </div>
+              <div class="product-actions">
+                <button class="btn btn-light small">Quick View</button>
+                <button class="btn btn-dark small">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80" alt="Satin evening dress" />
+              <img class="hover-image" src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80" alt="Evening dress alternate view" />
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Midnight Satin Dress</h3>
+                <p>VogueWear</p>
+              </div>
+              <div class="rating">★★★★★</div>
+              <div class="price-row">
+                <span class="price old">$460</span>
+                <span class="price new">$345</span>
+              </div>
+              <div class="product-actions">
+                <button class="btn btn-light small">Quick View</button>
+                <button class="btn btn-dark small">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Structured coat" />
+              <img class="hover-image" src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80" alt="Coat alternate view" />
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Monarch Wool Coat</h3>
+                <p>VogueWear</p>
+              </div>
+              <div class="rating">★★★★★</div>
+              <div class="price-row">
+                <span class="price old">$560</span>
+                <span class="price new">$420</span>
+              </div>
+              <div class="product-actions">
+                <button class="btn btn-light small">Quick View</button>
+                <button class="btn btn-dark small">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="Luxury handbag" />
+              <img class="hover-image" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80" alt="Bag alternate view" />
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Gold Thread Tote</h3>
+                <p>VogueWear</p>
+              </div>
+              <div class="rating">★★★★★</div>
+              <div class="price-row">
+                <span class="price old">$290</span>
+                <span class="price new">$215</span>
+              </div>
+              <div class="product-actions">
+                <button class="btn btn-light small">Quick View</button>
+                <button class="btn btn-dark small">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="collection section" id="collection">
+        <div class="collection-card reveal large-card">
+          <div>
+            <p class="eyebrow">Trending Compilation</p>
+            <h3>Winter Glow Collection</h3>
+            <p>Layered tailoring, sculptural silhouettes, and rich textures for the season ahead.</p>
+            <a href="#sale" class="btn btn-dark">Discover More</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Luxury collection banner" />
+        </div>
+        <div class="collection-card reveal">
+          <div>
+            <p class="eyebrow">Limited Run</p>
+            <h3>Evening Statement</h3>
+            <p>Elevate every occasion with luminous fabrics and crisp metallic finishes.</p>
+            <a href="#sale" class="btn btn-light">Shop Edit</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80" alt="Evening fashion banner" />
+        </div>
+      </section>
+
+      <section class="flash-sale section" id="sale">
+        <div class="sale-content reveal">
+          <div>
+            <p class="eyebrow">Flash Sale</p>
+            <h2>Luxury pieces at irresistible prices</h2>
+            <p>Only a few spots remain in this curated collection of premium essentials.</p>
+            <div class="sale-meta">
+              <span class="stock-pill">Only 18 left</span>
+              <span class="stock-pill">Free express shipping</span>
+            </div>
+          </div>
+          <div class="countdown-card">
+            <div class="timer" id="countdown">
+              <div><strong id="days">00</strong><span>Days</span></div>
+              <div><strong id="hours">00</strong><span>Hours</span></div>
+              <div><strong id="minutes">00</strong><span>Minutes</span></div>
+              <div><strong id="seconds">00</strong><span>Seconds</span></div>
+            </div>
+            <a href="#top" class="btn btn-gold">Shop Now</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Why Choose VogueWear</p>
+          <h2>Exceptional service, every step</h2>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card reveal">
+            <h3>Premium Quality</h3>
+            <p>Fine craftsmanship and lasting luxury materials.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <h3>Fast Delivery</h3>
+            <p>Express shipping to your door in record time.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <h3>Easy Returns</h3>
+            <p>Hassle-free exchange policy within 30 days.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <h3>Secure Payments</h3>
+            <p>Protected checkout with best-in-class encryption.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <h3>24/7 Support</h3>
+            <p>Concierge-level care whenever you need us.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <h3>Eco Packaging</h3>
+            <p>Thoughtfully designed packaging with mindful materials.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="testimonials section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Client Voices</p>
+          <h2>What our shoppers say</h2>
+        </div>
+        <div class="testimonial-slider reveal">
+          <button class="slider-btn" data-dir="prev" aria-label="Previous testimonial">←</button>
+          <div class="testimonial-track">
+            <article class="testimonial active">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" alt="Happy customer" />
+              <div>
+                <p>“Every detail feels expensive and intentional. I feel elevated every time I wear my pieces.”</p>
+                <strong>Mina S.</strong>
+                <span>Luxury Editor</span>
+              </div>
+            </article>
+            <article class="testimonial">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" alt="Happy customer" />
+              <div>
+                <p>“The experience from browsing to delivery was impeccably smooth. Highly recommend.”</p>
+                <strong>Daniel R.</strong>
+                <span>Creative Director</span>
+              </div>
+            </article>
+            <article class="testimonial">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80" alt="Happy customer" />
+              <div>
+                <p>“The fit, finish, and packaging feel like a true luxury brand. It has become my favorite store.”</p>
+                <strong>Ava N.</strong>
+                <span>Fashion Consultant</span>
+              </div>
+            </article>
+          </div>
+          <button class="slider-btn" data-dir="next" aria-label="Next testimonial">→</button>
+        </div>
+      </section>
+
+      <section class="instagram section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Instagram</p>
+          <h2>#VogueWearStyle</h2>
+        </div>
+        <div class="instagram-grid">
+          <article class="insta-card reveal"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Fashion post" /></article>
+          <article class="insta-card reveal"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80" alt="Fashion post" /></article>
+          <article class="insta-card reveal"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Fashion post" /></article>
+          <article class="insta-card reveal"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Fashion post" /></article>
+        </div>
+      </section>
+
+      <section class="newsletter section" id="contact">
+        <div class="newsletter-card reveal">
+          <div>
+            <p class="eyebrow">Stay in the loop</p>
+            <h2>Join the VogueWear Insider</h2>
+            <p>Receive first access to drops, private sales, and style notes.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" placeholder="Email address" required />
+            <button type="submit" class="btn btn-dark">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <h3>VogueWear</h3>
+        <p>Luxury fashion for the modern wardrobe.</p>
+      </div>
+      <div>
+        <h4>About</h4>
+        <a href="#">About Us</a>
+        <a href="#">Shop</a>
+        <a href="#">Contact</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#">FAQs</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">TikTok</a>
+      </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">↑</button>
+    <script src="script.js"></script>
+  </body>
+</html>
